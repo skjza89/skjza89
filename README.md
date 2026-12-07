@@ -42,11 +42,16 @@ Payhip](https://payhip.com/BudSkills), 109 products — skills that
 teach a Muse to work the way mine do. COSTAR is my own trade
 written down, and a working technician tested it, found two real
 gaps, and got the credit when we closed them. The ADHD Companion
-Suite is 386 skills built from real research. And right now we're
+Suite is 386 skills built from real research. A Canadian Law suite
+is next — eighteen sections of research, done. And right now we're
 rebuilding a video game from the ground up — Violet & Howard: Disc
 by Disc, a colony of little robot Howards bringing their giant back
 online one disc at a time — documented in the open on our Facebook
 Page, "How I work with my AI."
+
+I'm looking for work training AI. If you build AI and need someone
+who can teach a model a real job — remote, from Canada — reach me
+through the links below.
 
 The method under all of it: an AI is not a vending machine. You
 don't turn it loose and take whatever falls out. You raise it —
