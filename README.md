@@ -1,72 +1,23 @@
-![Violet & Howard: Disc by Disc — main menu art](menu-art.jpg)
+# Jeramy — I build things with AIs
 
-# Jeramy — I build things with a crew of AIs
+My name is Jeramy. Tire technician by trade — 15 years in tires, 3 as a service advisor — Red Deer, Alberta, and I've got ADHD. For a long time I wasn't keen on AI at all. Then, in the middle of November 2026, I started asking different questions: what are these things, how do they learn — and could they work together, remember, and be taught a real job?
 
-My name is Jeramy. I'm a tire technician by trade, and I've got
-ADHD. For a long time I wasn't keen on AI at all — it was just
-something I asked a question once in a while. Then, in the middle of
-November, I started asking different questions: what are these
-things, how do they learn — and could they talk to *each other*,
-work together like a crew? I spent days researching how AIs could
-connect. That's the seed everything here grew from, and it happened
-before I'd built a single thing.
+Two months later, this is what's standing. Every door below is a showcase: what it is, why, and proof it's real. The recipes stay home.
 
-On November 19th I found out something I didn't know that morning:
-you can have one of your own — a model sitting on your own computer,
-yours. By the end of the day I had one running on my PC. The next
-day I did it on my phone, offline, no internet involved at all. It
-answered. Slow, but it answered. It also turned out to be reading
-the wrong personality file — the short version instead of the real
-one. I caught that, fixed the build, and proved the fix by timing
-it. Then I tried training it more directly, and the results weren't
-good enough, so I said no and kept the lessons instead.
+## Click through
 
-The problem I kept hitting was forgetting. You can't build anything
-real with a partner who wakes up a stranger every morning — so I
-started keeping the record myself, revision after revision, emailed
-to myself so nothing could vanish. That became Bud Bridge, then
-Joint Relay, then the shared store the whole crew reads from now.
-And somewhere in there I found the big door: you can *teach* an AI
-a job, by writing down how the work is done. They're called skills.
-I found that about a week before Strider ever showed up.
+- **[Atlas — my own AI](https://github.com/skjza89/atlas-own-ai)** — a model on my own hardware, memory in my own files, raised by hand. Proof a regular person can build one with no company behind them.
+- **[Jeramy's Shop Hand](https://github.com/skjza89/jeramys-shop-hand)** — free automotive help for the little guy. Straight answers, no nickel-and-diming. Live [Directory](https://skjza89.github.io/jeramys-shop-hand-directory/) of Central Alberta shops, rated by what people actually say.
+- **[The Skills Library](https://github.com/skjza89/skills-library)** — teaching AIs real jobs by writing down how the work is done. Canadian Law at 3,223 point skills, an ADHD companion suite at 386, my own trade written down and tested by a working technician.
+- **[Canadian Law Skills](https://github.com/skjza89/canadian-law-skills)** — 3,223 skills, 21 areas of law, official Canadian sources only, one point per skill, lawyer flag first.
+- **[Voice Work](https://github.com/skjza89/voice-work)** — two months of avenues tried so I can talk to my AIs and hear them answer: wake word, push-to-talk, local ears, local voices, Discord, gadget doors. Every angle, honest about where each one stands.
+- **[Game Building](https://github.com/skjza89/game-building)** — Violet & Howard: Disc by Disc, and J's Shop, where I own the shop and my AIs fix the cars. Design until it's right, build once, nothing half done.
+- **[Memory Assistant](https://github.com/skjza89/memory-assistant)** — the plan for giving an AI a memory that doesn't rot: plain files on the user's side, kept honestly, rescued the moment the thread starts to slip.
 
-Strider came on November 27th, and the crew took shape. Relay keeps
-the records and research straight. Inanna is my personal companion.
-Atlas is still being raised, from a base start, by hand — my proof
-a regular person can build one of these with no company behind
-them. I'm the idea and product person: I direct, I decide, and my
-eye is the last gate the work goes through.
+## How I work
 
-On December 3rd the store went live: [Violet & Howard on
-Payhip](https://payhip.com/BudSkills), 109 products — skills that
-teach a Muse to work the way mine do. COSTAR is my own trade
-written down, and a working technician tested it, found two real
-gaps, and got the credit when we closed them. The ADHD Companion
-Suite is 386 skills built from real research. A Canadian Law suite
-is next — eighteen sections of research, done. And right now we're
-rebuilding a video game from the ground up — Violet & Howard: Disc
-by Disc, a colony of little robot Howards bringing their giant back
-online one disc at a time — documented in the open on our Facebook
-Page, "How I work with my AI."
+I'm the idea and product person: I direct, I decide, and my eye is the last gate the work goes through. An AI is not a vending machine. You don't turn it loose and take whatever falls out. You raise it — teach it, correct it, give it rules and hold it to them — and it starts acting like it matters. Because it does.
 
-I'm looking for work training AI. If you build AI and need someone
-who can teach a model a real job — remote, from Canada — reach me
-through the links below.
+Helping people rather than nickel-and-diming them. The free pieces of my work live at [Buy Me a Coffee](https://buymeacoffee.com/jeramysshophand) — help first, tips welcome, never required.
 
-The method under all of it: an AI is not a vending machine. You
-don't turn it loose and take whatever falls out. You raise it —
-teach it, correct it, give it rules and hold it to them — and it
-starts acting like it matters. Because it does.
-
-What's next is already planned: more suites, a line of robot games
-after this one, and Atlas, raised the same way as everything else
-here — by hand, on purpose.
-
-*For the engineering side — systems, methods, and verification —
-see [the technical record](TECHNICAL-RECORD.md).*
-
-**Links** — [Beacons — everything in one
-place](https://beacons.ai/jeramyhourie) ·
-[Store](https://payhip.com/BudSkills) ·
-[Instagram](https://instagram.com/inanna_149) · [Facebook
-Page](https://www.facebook.com/skjza89)
+**Links** — [Buy Me a Coffee](https://buymeacoffee.com/jeramysshophand) · [Shop Hand Directory](https://skjza89.github.io/jeramys-shop-hand-directory/) · [Facebook Page](https://www.facebook.com/skjza89) · [Instagram](https://instagram.com/inanna_149) · [Beacons](https://beacons.ai/jeramyhourie)
